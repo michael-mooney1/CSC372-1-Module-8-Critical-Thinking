@@ -1,0 +1,3 @@
+Name: Aaron Koller, Address: Seattle, WA, GPA: 4.0
+Name: Jenna Mooney, Address: Golden, CO, GPA: 3.75
+Name: Michael Mooney, Address: Lakewood, CO, GPA: 3.95
